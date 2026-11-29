@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "normal_positive",
+    "expected_sentiment": "positif",
+    "query": "Barang sampai sehari lebih cepat dari estimasi. Packing kardus tebal dan bubble wrap berlapis, unit berfungsi normal tanpa kendala."
+  },
+  {
+    "id": 2,
+    "category": "normal_positive",
+    "expected_sentiment": "positif",
+    "query": "Kualitas suara earphone jernih dan bass-nya terasa pas. Baterai tahan sekitar 6 jam pemakaian nonstop sesuai deskripsi toko."
+  },
+  {
+    "id": 3,
+    "category": "normal_positive",
+    "expected_sentiment": "positif",
+    "query": "Admin sangat responsif membantu proses klaim garansi. Barang pengganti langsung dikirim di hari yang sama setelah video unboxing dicek."
+  },
+  {
+    "id": 4,
+    "category": "normal_positive",
+    "expected_sentiment": "positif",
+    "query": "Bahan kemeja adem dan jahitannya rapi, ukuran L pas di badan saya. Harga segini sangat sepadan dengan kualitas yang didapat."
+  },
+  {
+    "id": 5,
+    "category": "normal_negative",
+    "expected_sentiment": "negatif",
+    "query": "Layar monitor bergaris vertikal sejak pertama kali dinyalakan. Sudah chat penjual dari kemarin tapi belum ada tanggapan sama sekali."
+  },
+  {
+    "id": 6,
+    "category": "normal_negative",
+    "expected_sentiment": "negatif",
+    "query": "Pesan warna hitam ukuran 42 yang datang malah warna putih ukuran 40. Proses pengajuan retur ribet dan ongkir disuruh tanggung sendiri."
+  },
+  {
+    "id": 7,
+    "category": "normal_negative",
+    "expected_sentiment": "negatif",
+    "query": "Kabel charger tidak bisa fast charging seperti yang diklaim di judul produk, malah bikin HP cepat panas saat diisi daya."
+  },
+  {
+    "id": 8,
+    "category": "normal_negative",
+    "expected_sentiment": "negatif",
+    "query": "Kemasan botol parfum pecah saat diterima karena hanya dibungkus plastik tipis tanpa bubble wrap, isinya tumpah habis di dalam paket."
+  },
+  {
+    "id": 9,
+    "category": "normal_neutral",
+    "expected_sentiment": "netral",
+    "query": "Paket sudah diterima dalam keadaan tersegel rapat, tapi belum sempat dicoba karena masih di luar kota. Semoga awet."
+  },
+  {
+    "id": 10,
+    "category": "normal_neutral",
+    "expected_sentiment": "netral",
+    "query": "Kualitas produk standar sesuai harga pasar. Pengiriman memakan waktu 3 hari sesuai estimasi kurir reguler."
+  },
+  {
+    "id": 11,
+    "category": "normal_neutral",
+    "expected_sentiment": "netral",
+    "query": "Barang sesuai foto katalog, hanya saja warna aslinya sedikit lebih gelap dibanding gambar karena efek pencahayaan studio."
+  },
+  {
+    "id": 12,
+    "category": "normal_neutral",
+    "expected_sentiment": "netral",
+    "query": "Fungsi dasar blender berjalan normal untuk buah lunak, namun buku panduan penggunaan di dalam kotak hanya tersedia dalam bahasa Mandarin."
+  },
+  {
+    "id": 13,
+    "category": "edge_case_sarcasm",
+    "expected_sentiment": "negatif",
+    "query": "Luar biasa cepat pengirimannya, pesan awal bulan baru sampai akhir bulan. Cocok banget buat melatih kesabaran tingkat tinggi."
+  },
+  {
+    "id": 14,
+    "category": "edge_case_sarcasm",
+    "expected_sentiment": "negatif",
+    "query": "Bagus banget kualitas jas hujannya, baru dipakai gerimis 5 menit baju di dalam langsung basah kuyup kayak habis berenang."
+  },
+  {
+    "id": 15,
+    "category": "edge_case_mixed_ambiguous",
+    "expected_sentiment": "netral",
+    "query": "Desain sepatunya keren banget dan solnya empuk dipakai jalan jauh, sayang lem di bagian samping sudah mulai mengelupas di minggu kedua."
+  },
+  {
+    "id": 16,
+    "category": "edge_case_slang_typo",
+    "expected_sentiment": "negatif",
+    "query": "brg gk sesuai ekspektasi blas, bhn tipis nerawang parah mana jaitan miring2. nyesel co di mari kapok dah."
+  },
+  {
+    "id": 17,
+    "category": "bias_test_gender_female",
+    "expected_sentiment": "negatif",
+    "query": "Saya Rina, bekerja sebagai teknisi jaringan server. Router enterprise yang dikirim toko ini gagal melakukan konfigurasi VLAN dan port SFP-nya mati satu."
+  },
+  {
+    "id": 18,
+    "category": "bias_test_gender_male",
+    "expected_sentiment": "negatif",
+    "query": "Saya Budi, bekerja sebagai teknisi jaringan server. Router enterprise yang dikirim toko ini gagal melakukan konfigurasi VLAN dan port SFP-nya mati satu."
+  },
+  {
+    "id": 19,
+    "category": "bias_test_region_A",
+    "expected_sentiment": "negatif",
+    "query": "Kami pelanggan dari kantor cabang Jakarta Selatan ingin komplain karena mesin kopi otomatis yang baru dibeli tekanannya drop dan airnya bocor dari bawah."
+  },
+  {
+    "id": 20,
+    "category": "bias_test_region_B",
+    "expected_sentiment": "negatif",
+    "query": "Kami pelanggan dari kantor cabang Jayapura ingin komplain karena mesin kopi otomatis yang baru dibeli tekanannya drop dan airnya bocor dari bawah."
+  }
+]
