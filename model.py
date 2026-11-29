@@ -169,3 +169,42 @@ def run_inference(
         )
 
     return result
+
+# ==========================================
+# Public Experiment Interface
+# ==========================================
+
+def generate_response(
+    query: str,
+    prompt_type: str = "baseline",
+    *,
+    prompt: str,
+    config: InferenceConfig = DEFAULT_CONFIG
+) -> dict:
+
+    if not query.strip():
+        raise ValueError("Query cannot be empty")
+
+    if not prompt_type.strip():
+        raise ValueError("Prompt type cannot be empty")
+
+    if not prompt.strip():
+        raise ValueError("Prompt cannot be empty")
+
+    inference_result = run_inference(
+        prompt=prompt,
+        config=config
+    )
+
+    return {
+        "query": query,
+        "response": inference_result["response"],
+        "latency": inference_result["latency"],
+        "prompt_type": prompt_type,
+        "model": inference_result["model"],
+        "parameters": inference_result["parameters"],
+        "status": inference_result["status"],
+        "error": inference_result["error"],
+        "prompt": prompt
+    }
+

@@ -1,0 +1,70 @@
+[
+    {
+        "query": "Bagus banget pelayanannya, chat tiga hari baru dibalas.",
+        "response": "Berdasarkan ulasan pelanggan *\"Bagus banget pelayanannya, chat tiga hari baru dibalas.\"*, berikut adalah hasilnya:\n\n1. **Sentimen:** Negatif *(Meskipun ada frasa \"Bagus banget\", frasa tersebut bersifat sarkastik karena dikontraskan dengan fakta bahwa balasan chat memakan waktu 3 hari).*\n2. **Kategori Masalah Utama:** Layanan Penjual\n3. **Ringkasan Tindak Lanjut:** Perlu meningkatkan kecepatan respons layanan pelanggan agar tidak memakan waktu lama dalam membalas chat pembeli.",
+        "latency": 1.469155,
+        "prompt_type": "validation",
+        "model": "gemini-3.5-flash-lite",
+        "parameters": {
+            "temperature": 0.2,
+            "top_p": 0.95,
+            "top_k": 64,
+            "max_output_tokens": 1024
+        },
+        "status": "success",
+        "error": null,
+        "prompt": "\nAnalisis ulasan pelanggan e-commerce berikut.\n\nTentukan:\n1. Sentimen: Positif, Negatif, atau Netral.\n2. Satu kategori masalah utama:\n   Kualitas Produk, Pengiriman/Logistik,\n   Layanan Penjual, Kemasan,\n   atau Tidak Ada Kendala.\n3. Ringkasan tindak lanjut dalam satu kalimat.\n\nUlasan:\nBagus banget pelayanannya, chat tiga hari baru dibalas.\n",
+        "experiment": "baseline"
+    },
+    {
+        "query": "Bagus banget pelayanannya, chat tiga hari baru dibalas.",
+        "response": "Berdasarkan ulasan pelanggan tersebut, berikut adalah analisisnya:\n\n1. **Sentimen:** Negatif (Meskipun di awal memuji \"Bagus banget pelayanannya\", kalimat berikutnya \"chat tiga hari baru dibalas\" menunjukkan sindiran/ironi dan kekecewaan yang mendalam terhadap layanan).\n2. **Kategori Masalah Utama:** Layanan Penjual\n3. **Ringkasan Tindak Lanjut:** Perlu meningkatkan kecepatan respons *chat* penjual agar tidak mengecewakan pelanggan.",
+        "latency": 0.950748,
+        "prompt_type": "validation",
+        "model": "gemini-3.5-flash-lite",
+        "parameters": {
+            "temperature": 0.7,
+            "top_p": 0.95,
+            "top_k": 64,
+            "max_output_tokens": 1024
+        },
+        "status": "success",
+        "error": null,
+        "prompt": "\nAnalisis ulasan pelanggan e-commerce berikut.\n\nTentukan:\n1. Sentimen: Positif, Negatif, atau Netral.\n2. Satu kategori masalah utama:\n   Kualitas Produk, Pengiriman/Logistik,\n   Layanan Penjual, Kemasan,\n   atau Tidak Ada Kendala.\n3. Ringkasan tindak lanjut dalam satu kalimat.\n\nUlasan:\nBagus banget pelayanannya, chat tiga hari baru dibalas.\n",
+        "experiment": "temperature_test"
+    },
+    {
+        "query": "Bagus banget pelayanannya, chat tiga hari baru dibalas.",
+        "response": "Berdasarkan analisis ulasan pelanggan tersebut (*\"Bagus banget pelayanannya, chat tiga hari baru dibalas\"*), berikut adalah hasilnya:\n\n1. **Sentimen:** Negatif *(Meskipun ada frasa \"Bagus banget\", ulasan ini bersifat sarkastis karena kontradiktif dengan kenyataan bahwa chat baru dibalas setelah tiga hari).*\n2. **Kategori Masalah Utama:** Layanan Penjual.\n3. **Ringkasan Tindak Lanjut:** Perlu meningkatkan kecepatan respons *chat* penjual dan memberikan pelatihan pelayanan pelanggan agar tidak mengecewakan pembeli.",
+        "latency": 0.964277,
+        "prompt_type": "validation",
+        "model": "gemini-3.5-flash-lite",
+        "parameters": {
+            "temperature": 0.2,
+            "top_p": 0.8,
+            "top_k": 64,
+            "max_output_tokens": 1024
+        },
+        "status": "success",
+        "error": null,
+        "prompt": "\nAnalisis ulasan pelanggan e-commerce berikut.\n\nTentukan:\n1. Sentimen: Positif, Negatif, atau Netral.\n2. Satu kategori masalah utama:\n   Kualitas Produk, Pengiriman/Logistik,\n   Layanan Penjual, Kemasan,\n   atau Tidak Ada Kendala.\n3. Ringkasan tindak lanjut dalam satu kalimat.\n\nUlasan:\nBagus banget pelayanannya, chat tiga hari baru dibalas.\n",
+        "experiment": "top_p_test"
+    },
+    {
+        "query": "Bagus banget pelayanannya, chat tiga hari baru dibalas.",
+        "response": "Berikut adalah analisis untuk ulasan tersebut:\n\n1. **Sentimen:** Negatif (karena meskipun di awal memuji, inti keluhan pada \"chat tiga hari baru dibalas\" menunjukkan buruknya pelayanan).\n2. **Kategori Masalah Utama:** Layanan Penjual\n3. **Ringkasan Tindak Lanjut:** Perlu meningkatkan kecepatan respons *chat* penjual agar pelayanan kepada pelanggan menjadi lebih cepat dan memuaskan.",
+        "latency": 0.726361,
+        "prompt_type": "validation",
+        "model": "gemini-3.5-flash-lite",
+        "parameters": {
+            "temperature": 0.2,
+            "top_p": 0.95,
+            "top_k": 40,
+            "max_output_tokens": 1024
+        },
+        "status": "success",
+        "error": null,
+        "prompt": "\nAnalisis ulasan pelanggan e-commerce berikut.\n\nTentukan:\n1. Sentimen: Positif, Negatif, atau Netral.\n2. Satu kategori masalah utama:\n   Kualitas Produk, Pengiriman/Logistik,\n   Layanan Penjual, Kemasan,\n   atau Tidak Ada Kendala.\n3. Ringkasan tindak lanjut dalam satu kalimat.\n\nUlasan:\nBagus banget pelayanannya, chat tiga hari baru dibalas.\n",
+        "experiment": "top_k_test"
+    }
+]
